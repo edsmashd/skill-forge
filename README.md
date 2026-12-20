@@ -34,4 +34,4 @@ python tests/test_audit_skill.py -v
 
 ## License
 
-MIT — see [LICENSE](LICENSE) and [references/provenance.md](references/provenance.md).
+Licensed under the MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE) and [references/provenance.md](references/provenance.md).

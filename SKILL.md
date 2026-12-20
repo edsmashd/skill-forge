@@ -1,7 +1,7 @@
 ---
 name: skill-forge
 description: "Author, upgrade, and validate high-ceiling agent skills beyond procedural how-tos. Fuses ambitious reference targets, Make No Mistakes verification, lean code-over-prose layout, and precision vocabulary. Not for merging large skill sets (use consolidate-skillz)."
-license: MIT
+license: MIT + NO CLAUDE License (MITNC-1.0) — see LICENSE
 metadata:
   author: edsmashd
   version: "1.0.0"
